@@ -38,22 +38,22 @@ window.PRODUTOS = [
     id: "bola-foto", categoria: "natal", ativo: true, selo: "Mais pedido",
     secao: "bolinhas",   // o cartão leva para a seção "Monte seu kit de bolinhas"
     nome: "Bolinha de acrílico com foto", nomeComanda: "Bolinhas com foto",
-    curta: "Acrílico de 6,5 cm com a sua foto, frente e verso. Kit 3 por R$ 25.",
-    descricao: "Bolinha de acrílico transparente de 6,5 cm com a foto que você escolher: a família, o casal, o pet, o primeiro Natal do bebê. Na frente vai a sua foto; no verso, \"Feliz Natal\", uma mensagem, a sua própria frase (sem custo) ou a foto de novo. Leva flocos de neve de isopor, laço na cor da sua árvore e cordão dourado para pendurar.",
-    preco: "R$ 10", unidade: "", prazo: "5 a 7 dias", minimo: "1 unidade",
-    personaliza: ["Foto na frente", "Verso", "Cor do laço", "Caixinha de presente"],
+    curta: "Acrílico de 6,5 cm com a sua foto, cada uma na sua caixinha casinha. Kit 3 por R$ 28.",
+    descricao: "Bolinha de acrílico transparente de 6,5 cm com a foto que você escolher: a família, o casal, o pet, o primeiro Natal do bebê. Na frente vai a sua foto; no verso, \"Feliz Natal\", uma mensagem, a sua própria frase (sem custo) ou a foto de novo. Leva flocos de neve de isopor, laço na cor da sua árvore e cordão dourado para pendurar. Cada bolinha vai na sua caixinha casinha com janelinha, pronta para presentear.",
+    preco: "R$ 11", unidade: "", prazo: "5 a 7 dias", minimo: "1 unidade",
+    personaliza: ["Foto na frente", "Verso", "Cor do laço", "Caixinha casinha inclusa"],
     foto: "natal-bolinhas-laco-flocos",   // foto real de um pedido (a antiga era natal-bola-acrilico-com-foto)
     // Exemplos de frase que aparecem na simulação quando a pessoa escolhe "Sua frase" e ainda não escreveu nada.
     exemplosFrase: ["Os melhores momentos foram com você", "2021 · 2027", "Vovó, te amamos", "Nosso primeiro Natal juntos"],
     // QUANTIDADE: "preco" é o valor do kit; "bolas" diz quantas bolinhas vêm (usado na caixinha e na economia).
-    // CAIXINHA: "maisPorBola" soma esse valor para CADA bolinha do kit (kit 3 + caixinhas = 25 + 3 = R$ 28).
+    // CAIXINHA: agora vem sempre (obrigatória) e já está no preço do kit. "caixinha: true" faz a simulação desenhar a caixinha.
     // LAÇO: "foto" escolhe a foto real que aparece na seção (img/NOME.webp, com fundo transparente).
     opcoes: [
       { id: "kit", nome: "Quantidade", itens: [
-        { nome: "1 bolinha",       detalhe: "unidade",      preco: 10, bolas: 1 },
-        { nome: "Kit 3 bolinhas",  detalhe: "R$ 8,33 cada", preco: 25, bolas: 3, selo: "mais pedido" },
-        { nome: "Kit 5 bolinhas",  detalhe: "R$ 8 cada",    preco: 40, bolas: 5 },
-        { nome: "Kit 10 bolinhas", detalhe: "R$ 7,50 cada", preco: 75, bolas: 10 },
+        { nome: "1 bolinha",       detalhe: "com caixinha", preco: 11, bolas: 1, caixinha: true },
+        { nome: "Kit 3 bolinhas",  detalhe: "R$ 9,33 cada", preco: 28, bolas: 3, caixinha: true, selo: "mais pedido" },
+        { nome: "Kit 5 bolinhas",  detalhe: "R$ 9 cada",    preco: 45, bolas: 5, caixinha: true },
+        { nome: "Kit 10 bolinhas", detalhe: "R$ 8,50 cada", preco: 85, bolas: 10, caixinha: true },
       ]},
       { id: "verso", nome: "Verso da bolinha", prefixo: "Verso", nota: "A frente leva sempre a sua foto. A foto e a frase você combina pelo WhatsApp.", itens: [
         { nome: "Feliz Natal",       detalhe: "arte de Natal",        mais: 0 },
@@ -69,14 +69,87 @@ window.PRODUTOS = [
         { nome: "Azul",                cor: "#1E3461", amostra: ["#1E3461"], foto: "bolinha-par-vermelho" },
         { nome: "Branco",              cor: "#F4F1EA", amostra: ["#F4F1EA"], foto: "bolinha-laco-verde" },
       ]},
-      { id: "caixa", nome: "Para presentear", itens: [
-        { nome: "Só as bolinhas",      detalhe: "com laço e cordão",   mais: 0 },
-        { nome: "Com caixinha casinha", detalhe: "uma por bolinha",   maisPorBola: 1, caixinha: true },
+    ],
+  },
+  // ÁRVORES DE CHENILLE (preços fechados em 10/12). O pisca-pisca soma R$ 12; a embalagem presente, R$ 7,90.
+  {
+    id: "arvore-mini-noel", categoria: "natal", ativo: true,
+    nome: "Mini árvore Papai Noel", nomeComanda: "Mini árvore Papai Noel",
+    curta: "Cerca de 15 cm, na base de Papai Noel com cinto e fivela.",
+    descricao: "Mini árvore de Natal feita à mão em chenille, com base de Papai Noel (copinho vermelho com cinto e fivela), estrela, laço e enfeites coloridos. Cerca de 15 cm. Pode levar pisca-pisca de LED a pilha.",
+    preco: "R$ 24,90", unidade: "", prazo: "5 a 7 dias", minimo: "1 unidade",
+    personaliza: ["Pisca-pisca", "Embalagem presente"],
+    foto: "natal-arvores-chenille-cores" /* provisória: troca para natal-arvore-mini-noel quando a foto subir */,
+    opcoes: [
+      { id: "pisca", nome: "Pisca-pisca", itens: [
+        { nome: "Sem pisca-pisca", detalhe: "só os enfeites", preco: 24.90 },
+        { nome: "Com pisca-pisca", detalhe: "LED a pilha",    preco: 36.90 },
+      ]},
+      { id: "embalagem", nome: "Para presentear", itens: [
+        { nome: "Sem embalagem",      detalhe: "só a árvore",                mais: 0 },
+        { nome: "Embalagem presente", detalhe: "saco transparente, laço e tag", mais: 7.90 },
       ]},
     ],
   },
   {
-    id: "monte-arvore", categoria: "natal", ativo: true, selo: "Monte a sua",
+    id: "arvore-mini-rosa", categoria: "natal", ativo: false /* liga quando chegarem as fotos: troque para true e ponha a foto */, selo: "Novidade",
+    nome: "Mini árvore Rosa", nomeComanda: "Mini árvore Rosa",
+    curta: "Cerca de 15 cm, em 3 tons de rosa, com tronco e base de madeira.",
+    descricao: "Mini árvore de Natal feita à mão em chenille, em 3 tons de rosa, com tronco e base de madeira. Cerca de 15 cm. Pode levar pisca-pisca de LED a pilha.",
+    preco: "R$ 29,90", unidade: "", prazo: "5 a 7 dias", minimo: "1 unidade",
+    personaliza: ["Pisca-pisca", "Embalagem presente"],
+    foto: "natal-arvores-chenille-cores" /* provisória: troca para natal-arvore-mini-noel quando a foto subir */,   // <- troque pela foto da rosa (img/natal-arvore-mini-rosa-480.webp e -800.webp)
+    opcoes: [
+      { id: "pisca", nome: "Pisca-pisca", itens: [
+        { nome: "Sem pisca-pisca", detalhe: "só os enfeites", preco: 29.90 },
+        { nome: "Com pisca-pisca", detalhe: "LED a pilha",    preco: 41.90 },
+      ]},
+      { id: "embalagem", nome: "Para presentear", itens: [
+        { nome: "Sem embalagem",      detalhe: "só a árvore",                mais: 0 },
+        { nome: "Embalagem presente", detalhe: "saco transparente, laço e tag", mais: 7.90 },
+      ]},
+    ],
+  },
+  {
+    id: "arvore-grande-bolacha", categoria: "natal", ativo: true, selo: "Com presentinhos",
+    nome: "Árvore grande na bolacha", nomeComanda: "Árvore grande na bolacha",
+    curta: "Na bolacha grande de madeira, lixada e polida, com presentinhos embaixo.",
+    descricao: "Árvore de Natal feita à mão em chenille, sobre uma bolacha grande de madeira, lixada e polida, com presentinhos embaixo. Estrela, laço, bengalinhas e pompons coloridos. Pode levar pisca-pisca de LED a pilha.",
+    preco: "R$ 79,90", unidade: "", prazo: "5 a 7 dias", minimo: "1 unidade",
+    personaliza: ["Pisca-pisca", "Embalagem presente"],
+    foto: "natal-arvores-chenille-cores" /* provisória: troca para natal-arvore-grande-bolacha quando a foto subir */,
+    opcoes: [
+      { id: "pisca", nome: "Pisca-pisca", itens: [
+        { nome: "Sem pisca-pisca", detalhe: "só os enfeites", preco: 79.90 },
+        { nome: "Com pisca-pisca", detalhe: "LED a pilha",    preco: 91.90 },
+      ]},
+      { id: "embalagem", nome: "Para presentear", itens: [
+        { nome: "Sem embalagem",      detalhe: "só a árvore",                mais: 0 },
+        { nome: "Embalagem presente", detalhe: "saco transparente, laço e tag", mais: 7.90 },
+      ]},
+    ],
+  },
+  {
+    id: "promo-dupla", categoria: "natal", ativo: true, selo: "Promoção",
+    nome: "Promo Dupla de Natal", nomeComanda: "Promo Dupla de Natal (2 grandes com pisca + mini de brinde)",
+    curta: "2 árvores grandes com pisca-pisca por R$ 169,90 e a mini Papai Noel de brinde.",
+    descricao: "Leve 2 árvores grandes na bolacha, com pisca-pisca, e ganhe 1 mini árvore Papai Noel de brinde. Avulsas, as 3 peças sairiam por R$ 208,70: você economiza R$ 38,80. Promoção válida para pedidos de Natal.",
+    preco: "R$ 169,90", unidade: "", prazo: "5 a 7 dias", minimo: "1 kit",
+    personaliza: ["2 grandes com pisca-pisca", "Mini Papai Noel de brinde", "Embalagem presente"],
+    foto: "natal-arvores-chenille-cores" /* provisória: troca para natal-promo-dupla quando a foto subir */,
+    opcoes: [
+      { id: "promo", nome: "O que vem", itens: [
+        { nome: "2 grandes + mini de brinde", detalhe: "grandes com pisca-pisca", preco: 169.90 },
+      ]},
+      { id: "embalagem", nome: "Para presentear", itens: [
+        { nome: "Sem embalagem",         detalhe: "só as árvores",            mais: 0 },
+        { nome: "Embalar as 2 grandes",  detalhe: "R$ 7,90 cada",             mais: 15.80 },
+        { nome: "Embalar as 3 árvores",  detalhe: "R$ 7,90 cada",             mais: 23.70 },
+      ]},
+    ],
+  },
+  {
+    id: "monte-arvore", categoria: "natal", ativo: false /* montador antigo, desligado em 10/12 (catálogo simples) */, selo: "Monte a sua",
     nome: "Monte sua árvore de chenille", nomeComanda: "Árvore de chenille",
     curta: "Escolha tamanho, cores, pisca-pisca, base e fotos. O preço aparece na hora.",
     descricao: "Árvore de chenille montada do seu jeito: você escolhe o tamanho, as cores, se leva pisca-pisca e qual base. Acompanha laço e enfeites, e as cores exatas você combina com a gente no WhatsApp.",
@@ -137,7 +210,7 @@ window.PRODUTOS = [
     foto: "natal-arvores-chenille-lacos",
   },
   {
-    id: "guirlanda", categoria: "natal", ativo: true,
+    id: "guirlanda", categoria: "natal", ativo: false /* fora do catálogo de Natal fechado em 10/12 */,
     nome: "Guirlanda de chenille",
     curta: "Guirlanda com laço e enfeites para a porta ou a parede.",
     descricao: "Guirlanda de chenille com laço e enfeites, leve e delicada. Pode levar o sobrenome da família ou uma frase de boas-vindas.",
@@ -200,7 +273,7 @@ window.PRODUTOS = [
     foto: "convite-casamento-azul",
   },
   {
-    id: "embalagens-natal", categoria: "embalagens", ativo: true,
+    id: "embalagens-natal", categoria: "embalagens", ativo: false /* fora do catálogo de Natal fechado em 10/12 */,
     nome: "Embalagens de Natal",
     curta: "Sacolinha com janela, cone, caixinha xadrez e tag \"com amor\".",
     descricao: "Embalagens prontas para presentear: sacolinha com janela, cone, caixinha xadrez e tag. Ideais para doces, biscoitos e kits de fim de ano.",

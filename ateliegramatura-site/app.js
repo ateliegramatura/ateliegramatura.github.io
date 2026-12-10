@@ -87,7 +87,7 @@
   if (D) {
     const faixa = $(".js-faixa-topo");
     faixa.hidden = false;
-    faixa.innerHTML = `<span class="brilho" aria-hidden="true">✦</span> Sua primeira compra tem <strong>${D.percentual}% de desconto</strong> <span class="sep">·</span> <span class="faixa-cupom">cupom ${esc_(D.cupom)}</span>`;
+    faixa.innerHTML = `<strong>Pedidos de Natal abertos</strong> <span class="sep">·</span> <span class="brilho" aria-hidden="true">✦</span> Sua primeira compra tem <strong>${D.percentual}% de desconto</strong> <span class="sep">·</span> <span class="faixa-cupom">cupom ${esc_(D.cupom)}</span>`;
     const ro = $(".js-rodape-oferta");
     ro.hidden = false;
     ro.innerHTML = `<strong>Primeira compra?</strong> Ganhe ${D.percentual}% de desconto com o cupom <span>${esc_(D.cupom)}</span>. Ele já vai escrito na sua mensagem.`;
@@ -101,7 +101,7 @@
     el.hidden = false;
     $(".js-natal-txt").textContent = dias === 0
       ? "Hoje é o último dia para pedidos de Natal"
-      : `Pedidos de Natal até ${fim.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" })} · faltam ${dias} ${dias === 1 ? "dia" : "dias"}`;
+      : `Pedidos abertos até ${fim.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" })} · faltam ${dias} ${dias === 1 ? "dia" : "dias"}`;
   }
 
   // ---------- catálogo ----------
