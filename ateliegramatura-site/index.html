@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Ateliê Gramatura² | Bolinhas de Natal com a sua foto</title>
+  <title>Ateliê Gramatura² | Catálogo de Natal</title>
   <meta name="description" content="Pedidos de Natal abertos. Bolinhas de acrílico com a sua foto, cada uma na sua caixinha de presente: kit 3 por R$ 28. Árvores de chenille feitas à mão a partir de R$ 24,90. Peça pelo WhatsApp.">
   <meta name="theme-color" content="#B8282E">
   <link rel="icon" type="image/png" href="favicon.png">
@@ -20,9 +20,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Gloock&family=Inter:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="natal.css">
+  <link rel="stylesheet" href="catalogo.css">
 </head>
 <body class="natal">
-  <a class="pular" href="#bolinhas">Pular para as bolinhas</a>
+  <a class="pular" href="#catalogo">Pular para o catálogo</a>
 
   <!-- FAIXA DE OFERTA -->
   <p class="faixa-topo js-faixa-topo" hidden></p>
@@ -35,8 +36,8 @@
         <span class="marca-nome"><small>Ateliê</small><span class="g-gorro">G<img class="gorro" src="img/gorro.svg" alt="" width="220" height="170"></span>ramatura<sup>2</sup></span>
       </a>
       <nav class="menu" aria-label="Seções">
-        <a href="#bolinhas">Bolinhas com foto</a>
-        <a href="#cat-natal">Árvores</a>
+        <a href="#cat-bolinhas">Bolinhas com foto</a>
+        <a href="#cat-arvores">Árvores</a>
         <a href="#como-pedir">Como pedir</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
@@ -49,134 +50,37 @@
   <div class="pisca js-pisca" aria-hidden="true"></div>
 
   <main id="inicio">
-    <!-- ABERTURA (especial de Natal) -->
-    <section class="hero hero-natal">
-      <div class="neve" aria-hidden="true"></div>
-      <div class="hero-in">
-        <p class="anota hero-anota">pedidos de Natal abertos</p>
-        <h1>A sua foto vira <em>enfeite de Natal</em></h1>
-        <p class="hero-sub">Bolinha de acrílico transparente com a sua foto, laço na cor da sua árvore e caixinha casinha para presentear.</p>
-        <a class="hero-preco" href="#bolinhas">
-          <span class="hp-kit">Kit 3 bolinhas</span>
-          <strong><small class="rs">R$</small> 28</strong>
-          <span class="hp-cada">com as caixinhas</span>
-        </a>
-        <div class="hero-acoes">
-          <a class="btn btn-natal" href="#bolinhas">Montar meu kit</a>
-          <a class="btn btn-linha js-wa-geral" href="#" target="_blank" rel="noopener">
-            <svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
-            Falar no WhatsApp
-          </a>
-        </div>
-        <p class="aviso-natal js-natal" hidden>
-          <span class="brilho" aria-hidden="true">✦</span>
-          <span class="js-natal-txt">Pedidos abertos para o Natal</span>
-        </p>
+    <!-- CABEÇALHO DA LOJA -->
+    <section class="loja" aria-labelledby="t-loja">
+      <div class="loja-capa" aria-hidden="true">
+        <div class="neve"></div>
+        <p class="loja-capa-txt">Natal feito <em>à mão</em></p>
       </div>
-      <div class="hero-palco" aria-hidden="true">
-        <img class="aq hp-aq" src="img/aq-2.webp" alt="">
-        <figure class="polaroid hp-foto"><img src="img/natal-caixinhas-presente-480.webp" alt="" width="480" height="600"><figcaption>prontas para presentear</figcaption></figure>
-        <div class="hp-bola balanca"><img src="img/bolinha-laco-verde.webp" alt="" width="640" height="669"></div>
-        <p class="hp-nota n1"><span>acrílico 6,5 cm</span><svg viewBox="0 0 60 40"><path d="M4 8c18-6 34 2 46 22m0 0-9-2m9 2 2-9"/></svg></p>
-        <p class="hp-nota n2"><svg viewBox="0 0 60 40"><path d="M56 6C40 2 22 10 10 30m0 0 9-1m-9 1-1-9"/></svg><span>laço na cor<br>da sua árvore</span></p>
-      </div>
-    </section>
-
-    <!-- MONTE SEU KIT DE BOLINHAS (opções e preços no produtos.js, produto "bola-foto") -->
-    <section class="bolinhas" id="bolinhas" aria-labelledby="t-bolinhas" hidden>
-      <div class="sec-cab">
-        <p class="anota">o mais pedido do Natal</p>
-        <h2 id="t-bolinhas">Monte seu kit de <span class="script">bolinhas</span></h2>
-        <p class="sec-sub">Escolha a quantidade, o verso e a cor do laço. Cada bolinha já vai na sua caixinha casinha. O valor aparece na hora.</p>
-      </div>
-      <div class="bl-card">
-        <div class="bl-palco js-bl-palco">
-          <img class="aq bl-aq" src="img/aq-1.webp" alt="" aria-hidden="true">
-          <p class="bl-etiqueta js-bl-etq" aria-hidden="true"></p>
-          <svg class="bl-svg js-bl-svg" viewBox="0 0 600 520" role="img" aria-label="Simulação do seu kit de bolinhas"></svg>
-          <div class="bl-botoes">
-            <button class="bl-bt js-bl-virar" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg><span>Ver o verso</span></button>
-            <button class="bl-bt js-bl-real" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Ver foto real</span></button>
-          </div>
-          <div class="bl-real js-bl-real-box" hidden>
-            <img class="js-bl-real-img" src="" alt="Foto real de um pedido do ateliê">
-            <p class="bl-real-leg js-bl-real-leg"></p>
-            <button class="bl-bt bl-real-fechar js-bl-real-fechar" type="button">Voltar para a simulação</button>
-          </div>
-          <div class="faiscas js-bl-faiscas" aria-hidden="true"></div>
-        </div>
-        <div class="bl-lado">
-          <ul class="bl-itens">
-            <li><b>Acrílico</b> transparente de 6,5 cm</li>
-            <li><b>Sua foto</b> na frente e no verso, se quiser</li>
-            <li><b>Flocos de neve</b> de isopor por dentro</li>
-            <li><b>Laço</b> na cor da sua árvore e cordão dourado</li>
-            <li><b>Caixinha casinha</b> com janelinha, inclusa</li>
+      <div class="loja-in">
+        <img class="loja-logo" src="img/foto-de-perfil-natal.webp" alt="Símbolo do Ateliê Gramatura com gorro de Papai Noel" width="400" height="400">
+        <div class="loja-info">
+          <h1 id="t-loja">Ateliê Gramatura²</h1>
+          <p class="loja-sub">Bolinhas com a sua foto e árvores de chenille, feitas à mão sob encomenda.</p>
+          <ul class="loja-meta">
+            <li class="loja-status"><span class="ponto" aria-hidden="true"></span><span class="js-natal-txt">Pedidos abertos para o Natal</span></li>
+            <li>Brusque · SC</li>
+            <li>Prazo 5 a 7 dias</li>
+            <li>Pedido pelo WhatsApp</li>
           </ul>
-          <div class="montar-opcoes js-bl-opcoes"></div>
-          <div class="montar-fim">
-            <div class="montar-total">
-              <span>Seu kit</span>
-              <strong class="js-bl-total" aria-live="polite"></strong>
-              <small class="js-bl-resumo"></small>
-              <small class="bl-economia js-bl-eco" hidden></small>
-            </div>
-            <div class="montar-acoes">
-              <button class="btn btn-natal js-bl-add" type="button"><svg class="ico-mais" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Adicionar à comanda</button>
-              <a class="btn btn-linha js-bl-wa" href="#" target="_blank" rel="noopener"><svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> Pedir no WhatsApp</a>
-            </div>
-            <p class="montar-nota">A foto você envia pelo WhatsApp e aprova a prévia antes. Pedidos abertos para o Natal.</p>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- MONTE SUA ÁRVORE (as opções e os preços ficam no produtos.js, produto "monte-arvore") -->
-    <section class="montar" id="monte-sua-arvore" aria-labelledby="t-montar" hidden>
-      <div class="sec-cab">
-        <p class="anota">para enfeitar a casa</p>
-        <h2 id="t-montar">Monte sua <span class="script">árvore</span></h2>
-        <p class="sec-sub">Árvore de chenille do seu jeito: escolha o tamanho, as cores, o pisca-pisca, a base e até fotos polaroid. O valor aparece na hora.</p>
-      </div>
-      <div class="montar-card">
-        <div class="montar-palco js-mt-palco">
-          <img class="aq montar-aq" src="img/aq-2.webp" alt="" aria-hidden="true">
-          <span class="montar-chao" aria-hidden="true"></span>
-          <div class="cena-pulo js-cena-pulo">
-            <svg class="mt-svg js-mt-svg" viewBox="0 0 300 450" role="img" aria-label="Simulação da árvore de chenille com as suas escolhas"></svg>
-          </div>
-          <div class="faiscas js-faiscas"></div>
-          <p class="montar-tam js-mt-tam"></p>
-        </div>
-        <div class="montar-lado">
-          <div class="montar-opcoes js-mt-opcoes"></div>
-          <div class="montar-fim">
-            <div class="montar-total">
-              <span>Sua árvore</span>
-              <strong class="js-mt-total" aria-live="polite"></strong>
-              <small class="js-mt-resumo"></small>
-            </div>
-            <div class="montar-acoes">
-              <button class="btn btn-natal js-mt-add" type="button"><svg class="ico-mais" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Adicionar à comanda</button>
-              <a class="btn btn-linha js-mt-wa" href="#" target="_blank" rel="noopener"><svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> Pedir no WhatsApp</a>
-            </div>
-            <p class="montar-nota">Laço e enfeites inclusos. Prazo de 5 a 7 dias.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CATÁLOGO -->
-    <section class="catalogo" id="catalogo" aria-labelledby="t-catalogo">
-      <div class="sec-cab">
-        <p class="anota">tudo do especial de Natal <svg class="seta" viewBox="0 0 40 44" aria-hidden="true"><path d="M4 6c16 0 26 10 24 32m0 0-7-6m7 6 6-7"/></svg></p>
-        <h2 id="t-catalogo">Catálogo de <span class="script">Natal</span></h2>
-      </div>
-      <nav class="chips" aria-label="Categorias">
-        <div class="chips-in js-chips"></div>
+    <!-- CATÁLOGO (os produtos ficam no produtos.js) -->
+    <section class="cat" id="catalogo" aria-label="Catálogo de Natal">
+      <nav class="abas" aria-label="Categorias">
+        <div class="abas-in js-abas"></div>
       </nav>
-      <div class="faixas js-faixas"></div>
-      <p class="nota-fotos">As fotos mostram o estilo de cada peça. A sua é criada a partir do seu pedido, e você aprova a prévia antes da produção.</p>
+      <div class="cat-in">
+        <div class="cat-destaques js-destaques"></div>
+        <div class="js-lista"></div>
+        <p class="nota-fotos">Tudo é feito sob encomenda. As fotos mostram peças do ateliê; a sua é feita a partir do seu pedido, e você aprova a prévia antes da produção.</p>
+      </div>
     </section>
 
     <!-- COMO PEDIR -->
@@ -189,13 +93,13 @@
       <ol class="passos-lista">
         <li>
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 14c0-2 1-3 3-3h22c2 0 3 1 3 3v24c0 2-1 3-3 3H13c-2 0-3-1-3-3z"/><path d="M16 20h16M16 26h10"/><path d="m28 31 3 3 6-7"/></svg>
-          <h3>Monte o seu pedido</h3>
-          <p>Escolha o kit de bolinhas, a árvore ou os dois e junte tudo na comanda.</p>
+          <h3>Escolha no catálogo</h3>
+          <p>Toque no produto, veja as fotos e escolha as opções. Pode juntar vários itens na sacola.</p>
         </li>
         <li>
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 12c0-2 1-3 3-3h26c2 0 3 1 3 3v17c0 2-1 3-3 3H22l-8 7v-7h-3c-2 0-3-1-3-3z"/><path d="M15 18h18M15 24h11"/></svg>
           <h3>Envie as fotos</h3>
-          <p>Mande a comanda e as fotos pelo WhatsApp. Pode ser foto do celular.</p>
+          <p>Mande o pedido e as fotos pelo WhatsApp. Pode ser foto do celular.</p>
         </li>
         <li>
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7 41 24 24 41 7 24z"/><path d="m24 15 9 9-9 9-9-9z"/></svg>
@@ -210,77 +114,6 @@
       </ol>
     </section>
 
-    <!-- COMANDA -->
-    <section class="pedido" id="pedido" aria-labelledby="t-pedido">
-      <div class="pedido-card">
-        <div class="sec-cab esq">
-          <h2 id="t-pedido">Sua <span class="script">comanda</span></h2>
-          <p class="sec-sub">Toque no botão “+” de cada produto para juntar tudo aqui. Depois é só enviar de uma vez pelo WhatsApp.</p>
-        </div>
-        <form class="form js-form" novalidate>
-          <div class="comanda">
-            <ul class="comanda-lista js-comanda-lista" aria-live="polite"></ul>
-            <p class="comanda-total js-comanda-total" hidden></p>
-            <p class="comanda-vazia js-comanda-vazia">Sua comanda está vazia. <a href="#catalogo">Escolher produtos</a></p>
-          </div>
-          <label class="campo">
-            <span>Sua ideia <em>(opcional)</em></span>
-            <textarea name="ideia" rows="3" placeholder="Ex.: uma bolinha com a foto dos avós e outra do nosso cachorro"></textarea>
-          </label>
-          <button class="btn btn-tinta btn-full" type="submit">
-            <svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
-            Enviar comanda no WhatsApp
-          </button>
-          <button class="btn-texto js-limpar" type="button" hidden>Limpar comanda</button>
-        </form>
-      </div>
-    </section>
-
-    <!-- SOBRE -->
-    <section class="sobre" id="sobre" aria-labelledby="t-sobre">
-      <img class="aq aq-sobre" src="img/aq-1.webp" alt="" aria-hidden="true" loading="lazy">
-      <div class="sec-cab">
-        <p class="anota">o ateliê</p>
-        <h2 id="t-sobre">Papel que vira <span class="script">lembrança</span></h2>
-      </div>
-      <div class="sobre-grid">
-        <figure class="polaroid sobre-foto"><img src="img/foto-de-perfil-natal.webp" alt="Símbolo G² do Ateliê Gramatura com gorro de Papai Noel" width="400" height="400" loading="lazy"><figcaption>especial de Natal</figcaption></figure>
-        <div class="sobre-txt">
-          <p class="sobre-lead">Gramatura é a medida que diz o quanto um papel é encorpado. O <strong>²</strong> é o nosso jeito de dizer que cada peça vai além: o capricho e o cuidado, em dobro.</p>
-          <p>Neste Natal, o Ateliê Gramatura² está todo dedicado às bolinhas com foto e às árvores de chenille. Cada peça é feita a partir do seu pedido: você manda a foto, a gente prepara a prévia e só produz depois do seu “aprovado”.</p>
-          <p>Somos um ateliê pequeno, de Brusque, Santa Catarina, e enviamos para todo o Brasil. Cada pedido é atendido de perto, do primeiro “oi” no WhatsApp até a entrega.</p>
-        </div>
-      </div>
-      <ul class="valores">
-        <li>
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40s-14-8.5-14-19a8 8 0 0 1 14-5.3A8 8 0 0 1 38 21c0 10.5-14 19-14 19z"/></svg>
-          <h3>Criado pra você</h3>
-          <p>Nada de modelo pronto. Nome, tema, cores e foto entram na arte desde o começo.</p>
-        </li>
-        <li>
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24s7-12 18-12 18 12 18 12-7 12-18 12S6 24 6 24z"/><circle cx="24" cy="24" r="5"/></svg>
-          <h3>Prévia antes de produzir</h3>
-          <p>Você vê a arte pelo WhatsApp e só produzimos depois do seu “aprovado”.</p>
-        </li>
-        <li>
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18 24 9l16 9v18L24 45 8 36z"/><path d="m8 18 16 9 16-9M24 27v18"/></svg>
-          <h3>Para todo o Brasil</h3>
-          <p>Embalagem cuidadosa e envio para qualquer cidade, com o frete calculado na conversa.</p>
-        </li>
-      </ul>
-      <blockquote class="manifesto">
-        <p>“Os detalhes são o que a gente guarda de um dia especial. É neles que a gente capricha.”</p>
-        <cite>Ateliê Gramatura²</cite>
-      </blockquote>
-      <div class="sobre-acoes">
-        <a class="btn btn-tinta" href="#catalogo">Ver catálogo</a>
-        <a class="btn btn-linha js-wa-geral" href="#" target="_blank" rel="noopener">
-          <svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
-          Falar com o ateliê
-        </a>
-      </div>
-    </section>
-
     <!-- FAQ -->
     <section class="faq" id="duvidas" aria-labelledby="t-faq">
       <div class="sec-cab">
@@ -288,11 +121,11 @@
         <h2 id="t-faq">Perguntas <span class="script">frequentes</span></h2>
       </div>
       <div class="faq-lista">
-        <details name="faq"><summary>Como envio a foto?</summary><p>Pelo WhatsApp, depois de mandar a comanda. Pode ser foto do celular; se ela precisar de ajuste, a gente avisa antes.</p></details>
-        <details name="faq"><summary>O que vai no verso da bolinha?</summary><p>Você escolhe: arte de “Feliz Natal”, uma mensagem de carinho ou a mesma foto (ou outra) dos dois lados.</p></details>
+        <details name="faq"><summary>Como envio a foto?</summary><p>Pelo WhatsApp, depois de mandar o pedido. Pode ser foto do celular; se ela precisar de ajuste, a gente avisa antes.</p></details>
+        <details name="faq"><summary>O que vai no verso da bolinha?</summary><p>Você escolhe: arte de “Feliz Natal”, uma mensagem de carinho, a sua própria frase (dedicatória, datas) ou foto dos dois lados.</p></details>
         <details name="faq"><summary>Posso escolher a cor do laço?</summary><p>Pode. Escolha a cor que combina com a sua árvore. Se quiser uma cor que não está no site, é só pedir no WhatsApp.</p></details>
         <details name="faq"><summary>A bolinha vem na caixinha?</summary><p>Vem sempre. Cada bolinha vai na nossa caixinha casinha de Natal, com janelinha para ela aparecer, e o valor já está no preço: 1 bolinha R$ 11, kit 3 R$ 28, kit 5 R$ 45 e kit 10 R$ 85.</p></details>
-        <details name="faq"><summary>Quanto custam as árvores?</summary><p>Mini árvore Papai Noel R$ 24,90 e árvore grande na bolacha R$ 79,90. O pisca-pisca soma R$ 12 e a embalagem presente (saco transparente, laço e tag) soma R$ 7,90 em qualquer árvore. Na Promo Dupla de Natal, 2 árvores grandes com pisca-pisca saem por R$ 169,90 com uma mini Papai Noel de brinde.</p></details>
+        <details name="faq"><summary>Quanto custam as árvores?</summary><p>Mini árvore Papai Noel (19 cm) R$ 24,90 e árvore grande na bolacha de madeira (32 cm) R$ 79,90. O pisca-pisca soma R$ 12 em qualquer árvore. Na árvore grande, a embalagem de presente (saco transparente, laço e tag) soma R$ 6,90. Na Promo Dupla de Natal, 2 árvores grandes com pisca-pisca saem por R$ 169,90 com uma mini Papai Noel de brinde.</p></details>
         <details name="faq"><summary>Qual é o prazo?</summary><p>De 5 a 7 dias depois da aprovação da prévia. Para chegar antes do Natal, quanto antes você pedir, melhor.</p></details>
         <details name="faq"><summary>Vocês entregam na minha cidade?</summary><p>Enviamos para todo o Brasil, com o frete calculado no WhatsApp. Em Brusque, a retirada é combinada pelo WhatsApp.</p></details>
         <details name="faq"><summary>Como funciona o pagamento?</summary><p>50% de sinal no Pix para garantir o pedido e o restante antes da entrega.</p></details>
@@ -320,12 +153,10 @@
         <div>
           <h3>Ateliê</h3>
           <ul>
-            <li><a href="#bolinhas">Bolinhas com foto</a></li>
-            <li><a href="#cat-natal">Árvores de chenille</a></li>
+            <li><a href="#cat-bolinhas">Bolinhas com foto</a></li>
+            <li><a href="#cat-arvores">Árvores de chenille</a></li>
             <li><a href="#catalogo">Catálogo de Natal</a></li>
             <li><a href="#como-pedir">Como pedir</a></li>
-            <li><a href="#pedido">Sua comanda</a></li>
-            <li><a href="#sobre">Sobre o ateliê</a></li>
             <li><a href="#duvidas">Perguntas frequentes</a></li>
           </ul>
         </div>
@@ -363,42 +194,75 @@
     </div>
   </footer>
 
-  <!-- COMANDA FLUTUANTE -->
-  <a class="pilula js-pilula" href="#pedido" aria-label="Ver comanda" hidden>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l2 3v15H5V6z"/><path d="M9 10h6M9 14h6M9 18h3"/></svg>
-    <span class="pilula-n js-pilula-n">0</span>
-  </a>
+  <!-- BARRA DA SACOLA -->
+  <button class="sacola-barra js-sacola-barra" type="button" hidden>
+    <span class="sb-n js-sb-n">0</span>
+    <span class="sb-txt">Ver sacola</span>
+    <strong class="js-sb-total"></strong>
+  </button>
   <div class="aviso js-aviso" role="status" aria-live="polite"></div>
 
   <!-- BOTÃO FLUTUANTE -->
-  <a class="flutuante js-wa-geral" href="#" target="_blank" rel="noopener" aria-label="Pedir no WhatsApp">
+  <a class="flutuante js-wa-geral js-flutuante" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
   </a>
 
-  <!-- MODAL DO PRODUTO -->
-  <dialog class="modal js-modal" aria-labelledby="m-nome">
-    <div class="modal-in">
-      <button class="modal-fechar js-fechar" type="button" aria-label="Fechar">
+  <!-- PRODUTO (abre ao tocar) -->
+  <dialog class="folha js-folha" aria-labelledby="f-nome">
+    <div class="folha-in">
+      <button class="folha-fechar js-fechar" type="button" aria-label="Fechar">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
-      <figure class="polaroid modal-foto"><img class="js-m-img" src="" alt="" width="800" height="1000"></figure>
-      <div class="modal-txt">
-        <p class="anota js-m-cat"></p>
-        <h2 id="m-nome" class="js-m-nome"></h2>
-        <p class="modal-preco"><span class="js-m-apartir">a partir de</span> <strong class="js-m-preco"></strong></p>
-        <p class="js-m-desc"></p>
-        <dl class="modal-info">
-          <div><dt>Prazo</dt><dd class="js-m-prazo"></dd></div>
-          <div><dt>Pedido mínimo</dt><dd class="js-m-min"></dd></div>
-        </dl>
-        <p class="modal-rotulo">Dá para personalizar</p>
-        <ul class="tags js-m-tags"></ul>
-        <div class="modal-opcoes js-m-opcoes" hidden></div>
-        <a class="btn btn-tinta btn-full js-m-wa" href="#" target="_blank" rel="noopener">
+      <div class="galeria">
+        <div class="gal-trilho js-gal" tabindex="0" aria-label="Fotos do produto"></div>
+        <button class="gal-seta ant js-gal-ant" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="gal-seta prox js-gal-prox" type="button" aria-label="Próxima foto"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        <div class="gal-pontos js-gal-pontos" aria-hidden="true"></div>
+      </div>
+      <div class="folha-txt">
+        <h2 id="f-nome" class="js-f-nome"></h2>
+        <p class="folha-desc js-f-desc"></p>
+        <ul class="folha-det js-f-det"></ul>
+        <p class="folha-preco"><s class="js-f-de"></s> <strong class="js-f-preco"></strong></p>
+        <div class="folha-opcoes js-f-opcoes"></div>
+        <label class="folha-obs">
+          <span>Alguma observação? <em>(opcional)</em></span>
+          <textarea class="js-f-obs" rows="2" maxlength="300" placeholder="Ex.: uma foto dos avós e outra do nosso cachorro"></textarea>
+        </label>
+      </div>
+      <div class="folha-rodape">
+        <div class="qtd" role="group" aria-label="Quantidade">
+          <button class="js-q-menos" type="button" aria-label="Diminuir">−</button>
+          <output class="js-q">1</output>
+          <button class="js-q-mais" type="button" aria-label="Aumentar">+</button>
+        </div>
+        <a class="btn btn-natal folha-pedir js-f-wa" href="#" target="_blank" rel="noopener">
           <svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
-          Pedir no WhatsApp
+          <span>Pedir</span><strong class="js-f-total"></strong>
         </a>
-        <button class="btn btn-linha btn-full js-m-add" type="button"><svg class="ico-mais" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Adicionar à comanda</button>
+        <button class="btn-texto folha-add js-f-add" type="button">Adicionar à sacola e continuar escolhendo</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SACOLA -->
+  <dialog class="folha js-sacola" aria-labelledby="s-tit">
+    <div class="folha-in">
+      <button class="folha-fechar js-fechar" type="button" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="folha-txt">
+        <h2 id="s-tit">Sua sacola</h2>
+        <ul class="sacola-lista js-sacola-lista"></ul>
+        <p class="sacola-total">Total <strong class="js-sacola-total"></strong></p>
+        <p class="sacola-nota">O frete é combinado pelo WhatsApp. As fotos você envia na conversa.</p>
+      </div>
+      <div class="folha-rodape">
+        <a class="btn btn-natal folha-pedir js-sacola-wa" href="#" target="_blank" rel="noopener">
+          <svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+          <span>Enviar pedido no WhatsApp</span>
+        </a>
+        <button class="btn-texto folha-add js-limpar" type="button">Esvaziar sacola</button>
       </div>
     </div>
   </dialog>
