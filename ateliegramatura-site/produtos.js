@@ -27,7 +27,7 @@ window.CONFIG = {
 };
 
 window.CATEGORIAS = [
-  { id: "natal",      nome: "Especial de Natal",       destaque: "Natal",    nota: "pedidos até 13/12" },
+  { id: "natal",      nome: "Especial de Natal",       destaque: "Natal",    nota: "pedidos abertos" },
   { id: "festa",      nome: "Festa infantil 3D",       destaque: "Festa",    nota: "no tema da sua festa" },
   { id: "convites",   nome: "Convites",                destaque: "Convites", nota: "casamento e save the date" },
   { id: "embalagens", nome: "Para presentear",         destaque: "Mimos",    nota: "embalagens de Natal" },

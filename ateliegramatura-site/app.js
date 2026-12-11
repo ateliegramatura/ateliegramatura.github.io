@@ -99,9 +99,7 @@
   if (dias >= 0) {
     const el = $(".js-natal");
     el.hidden = false;
-    $(".js-natal-txt").textContent = dias === 0
-      ? "Hoje é o último dia para pedidos de Natal"
-      : `Pedidos abertos até ${fim.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" })} · faltam ${dias} ${dias === 1 ? "dia" : "dias"}`;
+    $(".js-natal-txt").textContent = "Pedidos abertos para o Natal";
   }
 
   // ---------- catálogo ----------
